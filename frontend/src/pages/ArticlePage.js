@@ -12,6 +12,7 @@ const ArticlePage = () => {
 
   useEffect(() => {
     fetchArticle();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [slug]);
 
   const fetchArticle = async () => {
